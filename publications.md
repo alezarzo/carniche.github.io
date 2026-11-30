@@ -16,7 +16,7 @@ classes: wide
 ## Accepted
 
 ## 2026
-- Mallo Robla, M., **Zarzo-Arias, A.**, Russo, L. F., Delgado, M. M., Benjumea, R., González-Bernardo, E., Torres-Romero, E. J., de la Riva, I., Delibes, M., Alonso, D. & Penteriani, V. (2026). Behaviour of the Eurasian otter (lutra lutra) at latrine sites along a gradient of human pressure: an ethological approach. Journal of Ethology, 1-16. [10.1007/s10164-026-00903-w](https://doi.org/10.1007/s10164-026-00903-w)
+- Mallo Robla, M., **Zarzo-Arias, A.**, Russo, L. F., Delgado, M. M., Benjumea, R., González-Bernardo, E., Torres-Romero, E. J., de la Riva, I., Delibes, M., Alonso, D. & Penteriani, V. (2026). Behaviour of the Eurasian otter (*Lutra lutra*) at latrine sites along a gradient of human pressure: an ethological approach. Journal of Ethology, 1-16. [10.1007/s10164-026-00903-w](https://doi.org/10.1007/s10164-026-00903-w)
 
 ## 2025
 - **Zarzo-Arias, A.**, Heeres, R. W., Hertel, A. G., Leclerc, M., Frank, S. C., Steyaert, S. M. J. G., Kindberg, J., Swenson, J. E., Penteriani, V., Pelletier, F. & Zedrosser, A.(2025). The landscape of love” – sex-specific habitat-use during the mating season in a solitary large carnivore. Landscape Ecology, 40:222. DOI: [10.1007/s10980-025-02250-6](https://doi.org/10.1007/s10980-025-02250-6)
@@ -35,7 +35,7 @@ classes: wide
 
 ## 2024
 
-- Vazquez-Garcia, P., **Zarzo-Arias, A.**, Vigón, E., Alambiaga, I. & Monros, J. S. (2024). Modelling the distribution and habitat suitability of the European wildcat (Felis silvestris) in the Principality of Asturias (NW Spain) and its conservation implications. Animals, 14(18), 2708.  DOI: [10.3390/ani14182708](https://doi.org/10.3390/ani14182708).
+- Vazquez-Garcia, P., **Zarzo-Arias, A.**, Vigón, E., Alambiaga, I. & Monros, J. S. (2024). Modelling the distribution and habitat suitability of the European wildcat (*Felis silvestris*) in the Principality of Asturias (NW Spain) and its conservation implications. Animals, 14(18), 2708.  DOI: [10.3390/ani14182708](https://doi.org/10.3390/ani14182708).
 
 - Vaz, S., Ronquillo, C., Sobral-Souza, T., Hortal, J. & **Zarzo-Arias, A.** (2024). Casting light out of shadows: assessing the coverage of data on endemic firefly distribution in the Atlantic Forest. Global Ecology and Conservation, 54, e03169. DOI: [](https://doi.org/10.1016/j.gecco.2024.e03169).
 
@@ -85,7 +85,7 @@ classes: wide
 
 - Lamamy, C., Bombieri, G., **Zarzo-Arias, A.**, González-Bernardo, E., & Penteriani, V. (2019). Can landscape characteristics help explain the different trends of Cantabrian brown bear subpopulations?. Mammal Research, 64(4), 559-567. DOI: [](https://doi.org/10.1007/s13364-019-00440-7).
 
-- Ruiz-Villar, H., Morales-González, A., Bombieri, G., **Zarzo-Arias, A.** & Penteriani, V. (2019). Characterization of a brown bear         aggregation during the hyperphagia period in the Cantabrian Mountains, NW Spain. Ursus, 29(2), 93-100. DOI: [10.2192/URSU-D-29-1.1](https://doi.org/10.2192/URSU-D-29-1.1).
+- Ruiz-Villar, H., Morales-González, A., Bombieri, G., **Zarzo-Arias, A.** & Penteriani, V. (2019). Characterization of a brown bear aggregation during the hyperphagia period in the Cantabrian Mountains, NW Spain. Ursus, 29(2), 93-100. DOI: [10.2192/URSU-D-29-1.1](https://doi.org/10.2192/URSU-D-29-1.1).
 
 - Penteriani, V., **Zarzo‐Arias, A.**, Novo‐Fernández, A., Bombieri, G. & López‐Sánchez, C. A. (2019). Responses of an endangered brown bear population to climate change based on predictable food resource and shelter alterations. Global change biology, 25(3), 1133-1151. DOI: [](https://doi.org/10.1111/gcb.14564).
 
