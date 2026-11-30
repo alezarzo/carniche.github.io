@@ -10,5 +10,5 @@ header:
 classes: wide
 ---
 
-[geoSABINA](https://www.geosabina.com/)
 
+<a href="https://www.geosabina.com/" target="_blank" rel="noopener noreferrer"> geoSABINA </a> 
