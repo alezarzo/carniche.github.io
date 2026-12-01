@@ -57,15 +57,19 @@ More info at <a href=" https://www.ce3c.pt/en/agenda/advanced-courses/introducti
      
 # <a href=" https://bialowiezaecologyconference.org/" target="_blank" rel="noopener noreferrer">  36th European Mustelid Colloquium </a> in Białowieża, Poland
 
-<img src="/carniche.github.io/assets/images/MustelidPoland1.jpg"
-     alt="Ale_Poland"
+<img src="/carniche.github.io/assets/images/Poland.jpg"
+     alt="Poland"
      style="width: 100%; max-width: 400px; object-fit: cover; border-radius: 15px; display: block; margin: 20px auto;">
      
 We attended the 36th European Mustelid Colloquium in Białowieża, a small remote town in Poland, where we talked about interactions in SDMs and stoat's diet. 
+<img src="/carniche.github.io/assets/images/MustelidPoland1.jpeg"
+     alt="Ale_Poland"
+     style="width: 100%; max-width: 400px; object-fit: cover; border-radius: 15px; display: block; margin: 20px auto;">
+     
 We finally met the <a href=" https://europeanweaselgang.eu//" target="_blank" rel="noopener noreferrer"> Weasel Gang  </a> now that we are part of it and discussed upcoming topics to focus on regarding weseals and stoats.  
 And Hugo won the second best poster presentation!
 
-<img src="/carniche.github.io/assets/images/HugoPoland.jpg"
+<img src="/carniche.github.io/assets/images/PolandPremio.jpg"
      alt="Hugo_Poland"
      style="width: 100%; max-width: 400px; object-fit: cover; border-radius: 15px; display: block; margin: 20px auto;">
 
