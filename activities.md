@@ -57,7 +57,7 @@ More info at <a href=" https://www.ce3c.pt/en/agenda/advanced-courses/introducti
      
 # <a href=" https://bialowiezaecologyconference.org/" target="_blank" rel="noopener noreferrer">  36th European Mustelid Colloquium </a> in Białowieża, Poland
 
-<img src="/carniche.github.io/assets/images/Poland.jpg"
+<img src="/carniche.github.io/assets/images/Poland.JPG"
      alt="Poland"
      style="width: 100%; max-width: 400px; object-fit: cover; border-radius: 15px; display: block; margin: 20px auto;">
      
@@ -69,7 +69,7 @@ We attended the 36th European Mustelid Colloquium in Białowieża, a small remot
 We finally met the <a href=" https://europeanweaselgang.eu//" target="_blank" rel="noopener noreferrer"> Weasel Gang  </a> now that we are part of it and discussed upcoming topics to focus on regarding weseals and stoats.  
 And Hugo won the second best poster presentation!
 
-<img src="/carniche.github.io/assets/images/PolandPremio.jpg"
+<img src="/carniche.github.io/assets/images/PolandPremio.JPG"
      alt="Hugo_Poland"
      style="width: 100%; max-width: 400px; object-fit: cover; border-radius: 15px; display: block; margin: 20px auto;">
 
