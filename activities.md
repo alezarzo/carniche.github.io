@@ -59,7 +59,7 @@ More info at <a href=" https://www.ce3c.pt/en/agenda/advanced-courses/introducti
 
 <img src="/carniche.github.io/assets/images/Poland.JPG"
      alt="Poland"
-     style="width: 100%; max-width: 400px; object-fit: cover; border-radius: 15px; display: block; margin: 20px auto;">
+     style="width: 100%; max-width: 600px; object-fit: cover; border-radius: 15px; display: block; margin: 20px auto;">
      
 We attended the 36th European Mustelid Colloquium in Białowieża, a small remote town in Poland, where we talked about interactions in SDMs and stoat's diet. 
 <img src="/carniche.github.io/assets/images/MustelidPoland1.jpeg"
